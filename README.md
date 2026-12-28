@@ -13,7 +13,7 @@
 1. 打开 Emby 后台 → **插件** → **仓库**（Repositories）→ 添加仓库
 2. 名称随便填（如 `我的插件`），URL 填：
 
-   `https://cdn.jsdelivr.net/gh/veraalesialketsa741/Emby@main/manifest.json`
+   `https://raw.githubusercontent.com/veraalesialketsa741/Emby/main/manifest.json`
 
 3. 回到 **插件** → **目录**（Catalog），找到 **LLM_AI** → 安装，重启 Emby 即可。
 
@@ -21,4 +21,4 @@
 
 上游出新版后，把新版 zip 放进 `plugins/llm-ai/`，并在 `manifest.json` 的 `versions` 里加一条（`version` / `sourceUrl` / `checksum` / `timestamp`），Emby 的插件目录里就会出现更新提示，点一下就升上去了，不用再手动拷 DLL。
 
-注意：仓库清单用 jsDelivr 的 `@main` 地址，CDN 缓存更新可能要等几分钟；急用的话把 `@main` 换成具体 commit 号。
+注意：如果 Emby 那边拉不到清单，把上面 URL 换成 jsDelivr 镜像：`https://cdn.jsdelivr.net/gh/veraalesialketsa741/Emby@main/manifest.json`。
